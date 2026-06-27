@@ -28,8 +28,20 @@ a:hover{text-decoration:underline}
 .doc li{margin:.3em 0; color:#2c2c33}
 .doc hr{border:none; border-top:1px solid var(--line); margin:2em 0}
 .lede{font-size:18px; color:var(--muted); max-width:60ch}
-.landing .cards{display:grid; gap:14px; margin-top:24px}
-@media(min-width:560px){.landing .cards{grid-template-columns:1fr 1fr}}
+.home{max-width:760px; margin:0 auto; padding:8px 22px 40px}
+.hero{padding:24px 0 8px}
+.hero h1{font-size:32px; line-height:1.15; letter-spacing:-.02em; margin:.2em 0 .5em}
+.features{display:grid; gap:14px; margin:28px 0}
+@media(min-width:560px){.features{grid-template-columns:1fr 1fr}}
+.feature{
+  padding:20px; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface);
+}
+.feature h2{margin:0 0 6px; font-size:17px; letter-spacing:-.01em}
+.feature p{margin:0; color:var(--muted); font-size:15px}
+.promise{margin:28px 0 8px}
+.promise p{font-size:18px; color:var(--ink); max-width:60ch}
+.cards{display:grid; gap:14px; margin-top:24px}
+@media(min-width:560px){.cards{grid-template-columns:1fr 1fr 1fr}}
 .card{
   display:block; padding:20px; border:1px solid var(--line); border-radius:var(--radius);
   background:var(--bg); color:inherit;
